@@ -1,0 +1,2115 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/* flaticon */
+.utama{
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+}
+.bks-utama{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.nav{
+    width: 93%;
+    height: 95vh;
+}
+.nav-link {
+  text-decoration: none;
+  color: white;
+  display: block;
+  transition: 0.3s;
+}
+
+.nav-link.active {
+  color: #ffffff;
+  font-weight: bold;
+  border-left: 4px solid #ffffff;
+  padding-left: 10px;
+}
+/* BAGIAN KIRI */
+.kiri{
+    width: 23%;
+    height: 100vh;
+    background-color: rgb(1, 1, 51);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.profile{
+    width: 100%;
+    height: 20vh;
+}
+.pp{
+    width: 100%;
+    height: 17vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sp{
+    height: 2vh;
+}
+.bulat{
+    width: 39%;
+    height: 14vh;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(193, 193, 194);
+}
+.bulatdua{
+    width: 85%;
+    height: 12vh;
+    border-radius: 50%;
+    background-color: white;
+}
+.name{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: white;
+    font-size: 18px;
+}
+.logo{
+    width: 100%;
+    height: 6vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-logo{
+    width: 90%;
+    height: 6vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.kanan{
+    width: 88%;
+    height: 100vh;
+}
+.space{
+    height: 3vh;
+}
+.buttons{
+    width: 100%;
+    height: 45vh;
+}
+.bul {
+  width: 16.5%;
+  height: 5vh;
+  background-color: rgb(28, 18, 81); 
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.3s ease; 
+}
+.bul:hover {
+  background-color: white; 
+  cursor: pointer;
+}
+.bul svg {
+  transition: fill 0.3s ease;
+  fill: white;
+}
+.bul:hover svg {
+  fill: rgb(28, 18, 81);
+}
+.spc{
+    height: 1.5vh;
+}
+.list-button{
+    width: 100%;
+    height: 5vh;
+    color: white;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.cir{
+    width: 13%;
+    height: 4.5vh;
+    background-color: rgb(28, 18, 81);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+/* BAGIAN KANAN */
+
+.kanan{
+    width: 80%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-kanan{
+    width: 100%;
+    height: 100vh;
+    overflow: scroll;
+}
+.bks-kanan::-webkit-scrollbar{
+    display: none;
+}
+/* SLIDE PERTAMA */
+.slide-satu{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background: url('download\ -\ 2026-03-29T225141.485.jpg') center/cover no-repeat;
+    background-color: rgb(174, 173, 180);
+}
+.slide-satu::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4); /* gelapin */
+}
+.bks-satu{
+    width: 80%;
+    height: 30vh;
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    color: white;
+}
+.text-atas{
+    font-size: 30px;
+}
+.text-bawah{
+    font-size: 23px;
+}
+/* SLIDE KEDUA */
+.slide-dua{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+}
+.spcss{
+    height: 1.5vh;
+}
+.bks-dua{
+    width: 85%;
+    height: 90vh;
+}
+.about{
+    width: 100%;
+    height: 5vh;
+    font-size: 18px;
+}
+.garis{
+    width: 7%;
+    height: 0.5vh;
+    background-color: aqua;
+    border: 20px;
+}
+.desk{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    font-size: 15px;
+}
+
+.card{
+    width: 100%;
+    height: 42vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.kiri-card{
+    width: 35%;
+    height: 42vh;
+    background-color: rgb(224, 223, 228);
+}
+.kanan-card{
+    width: 60%;
+    height: 42vh;
+}
+.bulat {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 5px solid #ccc;
+}
+
+.bulat img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.jud{
+    width: 100%;
+    height: 4vh;
+    font-size: 13px;
+}
+.deksripsi{
+    width: 100%;
+    height: 5vh;
+    font-size: 12px;
+}
+.biodata{
+    width: 100%;
+    height: 21vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-bio{
+    width: 100%;
+    height: 17vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.kir-bio{
+    width: 42%;
+    height: 17vh;
+}
+.card-bio{
+    width: 100%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    height: 2.5vh;
+    font-size: 14px;
+}
+.kan-bio{
+    width: 42%;
+    height: 17vh;
+}
+.spcs{
+    height: 3vh;
+}
+.deksripsi-dua{
+    width: 100%;
+    height: 9vh;
+    display: flex;
+    font-size: 12px;
+    justify-content: start;
+    align-items: center;
+}
+.rating{
+    width: 100%;
+    height: 20vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.card-rating{
+    width: 20%;
+    height: 13vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.kiri-rating{
+    width: 40%;
+    height: 10vh;
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.kanan-rating{
+    width: 55%;
+    height: 18vh;
+    margin-bottom: -50px;
+}
+.atasrating{
+    width: 100%;
+    height: 8vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+.bawah-rating{
+    width: 100%;
+    height: 2vh;
+    font-size: 10px;
+    font-weight: bold;
+    color: gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.text-bawah-rating{
+    width: 100%;
+    height: 4vh;
+    font-size: 11px;
+    color: gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.kiri-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+/* SLIDE KE-3 */
+
+.slide-tiga{
+    width: 100%;
+    height: 150vh;
+    background-color: maroon;
+}
+.atas-tiga{
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(224, 223, 228);
+}
+.bks-tiga{
+    width: 85%;
+    height: 45vh;
+}
+.skills{
+    width: 100%;
+    height: 6vh;
+    font: 18px;
+}
+.bawah-tiga{
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.spckec{
+    height: 2vh;
+}
+.space-tiga-bawah{
+    height: 3vh;
+}
+.resume{
+    width: 100%;
+    height: 7vh;
+    font-size: 18px;
+}
+.text-resume{
+    width: 100%;
+    height: 5vh;
+    font-size: 13px;
+}
+.bks-bawah-tiga{
+    width: 85%;
+    height: 100vh;
+}
+.garis{
+    background-color: rgb(14, 92, 165);
+}
+.text-tiga{
+    width: 100%;
+    height: 5vh;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    font-size: 13px;
+}
+.spce{
+    height: 5vh;
+}
+.percentage{
+    width: 100%;
+    height: 28vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.kanan-percentage{
+    width: 48%;
+    height: 28vh;
+}
+.kiri-percentage{
+    width: 48%;
+    height: 28vh;
+}
+.percentage-stage{
+    width: 100%;
+    height: 5vh;
+}
+.judul-stage{
+    width: 100%;
+    height: 1.5vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+}
+.isi-stage{
+    width: 100%;
+    height: 2vh;
+    background-color: rgb(193, 192, 196);
+}
+.isi-stage-full{
+    width: 100%;
+    height: 2vh;
+    background-color: rgb(14, 92, 165);
+}
+.space-stage{
+    height: 4.5vh;
+}
+.spcex{
+    height: 1vh;
+}
+.isi-stage-full2{
+    width: 90%;
+    height: 2vh;
+    background-color: rgb(14, 92, 165);
+}
+.isi-stage-full3{
+    width: 75%;
+    height: 2vh;
+    background-color: rgb(14, 92, 165);
+}
+.isi-stage-full4{
+    width: 80%;
+    height: 2vh;
+    background-color: rgb(14, 93, 165);
+}
+.isi-stage-full5{
+    width: 90%;
+    height: 2vh;
+    background-color: rgb(14, 93, 165);
+}
+.isi-stage-full6{
+    width: 55%;
+    height: 2vh;
+    background-color: rgb(14, 93, 165);
+}
+.res{
+    width: 100%;
+    height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-res{
+    width: 100%;
+    height: 73vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-res img{
+    width: 100%;
+    height: 70vh;
+}
+.kanan-resume{
+    width: 45%;
+    height: 55vh;
+    border: 2px solid red;
+}
+.first-resume{
+    width: 100%;
+    height: 25vh;
+    border: 2px solid blue;
+}
+.judul-resume{
+    width: 100%;
+    height: 5vh;
+    border: 2px solid black;
+    font-size: 15px;
+}
+.isires{
+    width: 100%;
+    height: 18vh;
+    border: 2px solid black;
+}
+.kanan-res{
+      width: 10%;
+      
+}
+.kiri-resume{
+    width: 45%;
+    height: 55vh;
+    border: 2px solid red;
+}
+
+/* SLIDE EMPAT */
+.slide-empat{
+    width: 100%;
+    height: 165vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(224, 223, 228);
+}
+.bks-empat{
+    width: 85%;
+    height: 160vh;
+}
+.judul-empat{
+    width: 100%;
+    height: 6vh;
+}
+.spcee{
+    height: 1.5vh;
+}
+.deks-empat{
+    width: 100%;
+    height: 6vh;
+    font-size: 14px;
+}
+.space-empat{
+    height: 4vh;
+}
+.porto{
+    width: 100%;
+    height: 6vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+}
+.spe{
+    width: 3%;
+}
+.spcxe{
+    height: 1.5vh;
+}
+.tahap1{
+    width: 100%;
+    height: 30vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.carrd{
+    width: 30%;
+    height: 30vh;
+    background-color: gray;
+}
+
+/* SLIDE KELIMA */
+
+.slide-lima{
+    width: 100%;
+    height: 120vh;
+    background-color: chocolate;
+}
+.atas-lima{
+    width: 100%;
+    height: 60vh;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bawah-lima{
+    width: 100%;
+    height: 60vh;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.spcszx{
+    height: 1vh;
+}
+.bks-lima{
+    width: 85%;
+    height: 55vh;
+}
+.bawah-lima{
+    width: 100%;
+    height: 60vh;
+    background-color: rgb(224, 223, 228);
+}
+.judul-lima{
+    width: 100%;
+    height: 6vh;
+    font-size: 18px;
+}
+.carrd1{
+    width: 30%;
+    height: 30vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: gray;
+}
+.carrd{
+    width: 30%;
+    height: 30vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: gray;
+}
+.spacebutton{
+    height: 3vh;
+}
+.bks-carrd{
+    width: 95%;
+    height: 28vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-carrd1{
+    width: 95%;
+    height: 28vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-carrd img,
+.bks-carrd1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.all-services{
+    width: 100%;
+    height: 35vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.kiri-service{
+    width: 33.3%;
+    height: 35vh;
+}
+.kanan-service{
+    width: 33.3%;
+    height: 35vh;
+}
+.tengah-service{
+    width: 33.3%;
+    height: 35vh;
+}
+.service-all{
+    width: 100%;
+    height: 15vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logonya{
+    width: 30%;
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.dalem{
+    width: 70%;
+    height: 8vh;
+    background-color: rgb(14, 92, 165);
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+.judul-service{
+    width: 70%;
+    height: 15vh;
+    margin-top: 10px;
+}
+.atas-service{
+    width: 100%;
+    height: 4vh;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    font-size: 10px;
+}
+.bawah-service{
+    width: 100%;
+    height: 10vh;
+    font-size: 10px;
+}
+.review{
+    width: 100%;
+    height: 40vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: scroll;
+}
+.review::-webkit-scrollbar{
+    display: none;
+}
+.bks-review{
+    flex-shrink: 0;
+    width: 190%;
+    height: 40vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-review::-webkit-scrollbar{
+    display: none;
+}
+.wong{
+    width: 80%;
+    height: 40vh;
+}
+.reviewny{
+    width: 100%;
+    height: 20vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.space-rev{
+    width: 15%;
+}
+.bks-reviewny{
+    width: 100%;
+    height: 20vh;
+    background-color: white;
+    box-shadow: 0px 2px 2px 0px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.text-review{
+    width: 90%;
+    height: 18vh;
+    font-size: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.wongny{
+    width: 100%;
+    height: 12vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.profwong{
+    width: 25%;
+    height: 11vh;
+    background-color: gray;
+    border-radius: 50%;
+}
+.namany{
+    width: 100%;
+    height: 3vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.profny{
+    width: 100%;
+    height: 3vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.s{
+    height: 1vh;
+}
+/* SLIDE ENAM */
+
+.slide-enam{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+}
+.bks-enam{
+    width: 90%;
+    height: 100vh;
+}
+.bks-enam-atas{
+    width: 90%;
+    height: 15vh;
+}
+.spxc{
+    height: 4vh;
+}
+.formulir{
+    width: 100%;
+    height: 65vh;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(239, 239, 239);
+}
+.bks-formulir{
+    width: 95%;
+    height: 63vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.kiri-formulir{
+    width: 40%;
+    height: 60vh;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    box-shadow: 0px 1px 5px 0px;
+}
+.spcxe{
+    height: 2vh;
+}
+.isi-formulir{
+    width: 95%;
+    height: 58vh;
+    margin-top: 30px;
+}
+.isi-formulir img{
+    width: 100%;
+    height: 53vh;
+    margin-top: -30px;
+}
+.kanan-formulir{
+    width: 55%;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+    box-shadow: 0px 1px 5px 0px;
+    background-color: white;
+}
+.bks-formulir-kanan{
+    width: 90%;
+    height: 55vh;
+}
+.atas-name{
+    width: 100%;
+    height: 8vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.tengah-name{
+    width: 100%;
+    height: 8vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.tengah-named{
+    width: 100%;
+    height: 23vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.kiri-name{
+    width: 47%;
+    height: 8vh;
+}
+.kiri-named{
+    width: 100%;
+    height: 8vh;
+}
+.kiri-namedd{
+    width: 100%;
+    height: 23vh;
+}
+.atas-name-kiri{
+    width: 100%;
+    height: 8vh;
+    
+}
+.atas-name-kirid{
+    width: 100%;
+    height: 8vh;
+    
+}
+.atas-name-kirid input{
+    width: 100%;
+    height: 4vh;
+}
+.atas-name-kiri input{
+    width: 100%;
+    height: 4vh;
+}
+.atas-name-kiridd{
+    width: 100%;
+    height: 23vh;
+    
+}
+.atas-name-kiridd input{
+    width: 100%;
+    height: 22vh;
+}
+.tengah-named button{
+    width: 35%;
+    height: 5vh;
+    border-radius: 35px;
+    color: white;
+    border: none;
+    background-color: rgb(22, 123, 218);
+}
+.copyright{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-copyright{
+    width: 40%;
+    height: 9vh;
+}
+.spcxe{
+    height: 2vh;
+}
+.atas-copyright{
+    width: 100%;
+    height: 2vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.atas-copyright p{
+    font-size: 13px;
+}
+.bawah-copyright{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 11px;
+}
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (max-width: 768px) {
+
+/* flaticon */
+.utama{
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+    flex-wrap: wrap;
+}
+.bks-utama{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+        flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.kiri{
+    width: 23%;
+    height: 100vh;
+    background-color: rgb(1, 1, 51);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+        flex-wrap: wrap;
+}
+.profile{
+    width: 100%;
+    height: 20vh;
+}
+.pp{
+    width: 100%;
+    height: 17vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sp{
+    height: 2vh;
+}
+.bulat{
+    width: 39%;
+    height: 14vh;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(193, 193, 194);
+}
+.bulatdua{
+    width: 85%;
+    height: 12vh;
+    border-radius: 50%;
+    background-color: white;
+}
+.name{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: white;
+    font-size: 18px;
+}
+.logo{
+    width: 100%;
+    height: 6vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-logo{
+    width: 90%;
+    height: 6vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.kanan{
+    width: 88%;
+    height: 100vh;
+}
+.space{
+    height: 3vh;
+}
+.buttons{
+    width: 100%;
+    height: 45vh;
+}
+.bul {
+  width: 16.5%;
+  height: 5vh;
+  background-color: rgb(28, 18, 81); 
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.3s ease; 
+}
+.bul:hover {
+  background-color: white; 
+  cursor: pointer;
+}
+.bul svg {
+  transition: fill 0.3s ease;
+  fill: white;
+}
+.bul:hover svg {
+  fill: rgb(28, 18, 81);
+}
+.spc{
+    height: 1.5vh;
+}
+.list-button{
+    width: 100%;
+    height: 5vh;
+    color: white;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.cir{
+    width: 13%;
+    height: 4.5vh;
+    background-color: rgb(28, 18, 81);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+/* BAGIAN KANAN */
+
+.kanan{
+    width: 80%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-kanan{
+    width: 100%;
+    height: 100vh;
+    overflow: scroll;
+}
+.bks-kanan::-webkit-scrollbar{
+    display: none;
+}
+/* SLIDE PERTAMA */
+.slide-satu{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background: url('download\ -\ 2026-03-29T225141.485.jpg') center/cover no-repeat;
+    background-color: rgb(174, 173, 180);
+}
+.slide-satu::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4); /* gelapin */
+}
+.bks-satu{
+    width: 80%;
+    height: 30vh;
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    color: white;
+}
+.text-atas{
+    font-size: 30px;
+}
+.text-bawah{
+    font-size: 23px;
+}
+/* SLIDE KEDUA */
+.slide-dua{
+    width: 100%;
+    height: 120vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+}
+.spcss{
+    height: 1.5vh;
+}
+.bks-dua{
+    width: 85%;
+    height: 120vh;
+}
+.about{
+    width: 100%;
+    height: 5vh;
+    font-size: 18px;
+}
+.garis{
+    width: 7%;
+    height: 0.5vh;
+    background-color: aqua;
+    border: 20px;
+}
+.desk{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    font-size: 15px;
+}
+
+.card{
+    width: 100%;
+    height: 42vh;
+        flex-wrap: wrap;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.kiri-card{
+    width: 100%;
+        flex-wrap: wrap;
+    height: 42vh;
+    background-color: rgb(224, 223, 228);
+}
+.kanan-card{
+    width: 100%;
+    flex-wrap: wrap;
+    height: 42vh;
+}
+.bulat {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 5px solid #ccc;
+}
+
+.bulat img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.jud{
+    width: 100%;
+    height: 4vh;
+    flex-wrap: wrap;
+    font-size: 13px;
+}
+.deksripsi{
+    width: 100%;
+    height: 5vh;
+    font-size: 12px;
+}
+.biodata{
+    width: 100%;
+    height: 21vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-bio{
+    width: 100%;
+    height: 17vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.kir-bio{
+    width: 42%;
+    height: 17vh;
+}
+.card-bio{
+    width: 100%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    height: 2.5vh;
+    font-size: 10px;
+}
+.kan-bio{
+    width: 42%;
+    height: 17vh;
+}
+.spcs{
+    height: 3vh;
+}
+.deksripsi-dua{
+    width: 100%;
+    height: 9vh;
+    display: flex;
+    font-size: 12px;
+    justify-content: start;
+    align-items: center;
+}
+.rating{
+    width: 90%;
+    height: 15vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 340px;
+    position: fixed;
+    width: 100%;
+    height: 60px;
+    bottom: 0;
+    left: 0;
+    z-index: 999;
+    display: flex;
+    justify-content: center;
+}
+.card-rating{
+    width: 20%;
+    height: 13vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.kiri-rating{
+    width: 40%;
+    height: 10vh;
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.kanan-rating{
+    width: 55%;
+    height: 18vh;
+    margin-bottom: -50px;
+}
+.atasrating{
+    width: 100%;
+    height: 8vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+.bawah-rating{
+    width: 100%;
+    height: 2vh;
+    font-size: 10px;
+    font-weight: bold;
+    color: gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.text-bawah-rating{
+    width: 100%;
+    height: 4vh;
+    font-size: 11px;
+    color: gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.kiri-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+/* SLIDE KE-3 */
+
+.slide-tiga{
+    width: 100%;
+    height: 100vh;
+    background-color: maroon;
+}
+.atas-tiga{
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(224, 223, 228);
+}
+.bks-tiga{
+    width: 85%;
+    height: 45vh;
+}
+.skills{
+    width: 100%;
+    height: 6vh;
+    font: 18px;
+}
+.bawah-tiga{
+    width: 100%;
+    height: 50vh;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.spckec{
+    height: 2vh;
+}
+.space-tiga-bawah{
+    height: 3vh;
+}
+.resume{
+    width: 100%;
+    height: 7vh;
+    font-size: 18px;
+}
+.text-resume{
+    width: 100%;
+    height: 5vh;
+    font-size: 13px;
+}
+.bks-bawah-tiga{
+    width: 85%;
+    height: 50vh;
+}
+.garis{
+    background-color: rgb(14, 92, 165);
+}
+.text-tiga{
+    width: 100%;
+    height: 5vh;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    font-size: 13px;
+}
+.spce{
+    height: 5vh;
+}
+.percentage{
+    width: 100%;
+    height: 28vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.kanan-percentage{
+    width: 48%;
+    height: 28vh;
+}
+.kiri-percentage{
+    width: 48%;
+    height: 28vh;
+}
+.percentage-stage{
+    width: 100%;
+    height: 5vh;
+}
+.judul-stage{
+    width: 100%;
+    height: 1.5vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+}
+.isi-stage{
+    width: 100%;
+    height: 2vh;
+    background-color: rgb(193, 192, 196);
+}
+.isi-stage-full{
+    width: 100%;
+    height: 2vh;
+    background-color: rgb(14, 92, 165);
+}
+.space-stage{
+    height: 4.5vh;
+}
+.spcex{
+    height: 1vh;
+}
+.isi-stage-full2{
+    width: 90%;
+    height: 2vh;
+    background-color: rgb(14, 92, 165);
+}
+.isi-stage-full3{
+    width: 75%;
+    height: 2vh;
+    background-color: rgb(14, 92, 165);
+}
+.isi-stage-full4{
+    width: 80%;
+    height: 2vh;
+    background-color: rgb(14, 93, 165);
+}
+.isi-stage-full5{
+    width: 90%;
+    height: 2vh;
+    background-color: rgb(14, 93, 165);
+}
+.isi-stage-full6{
+    width: 55%;
+    height: 2vh;
+    background-color: rgb(14, 93, 165);
+}
+.res{
+    width: 100%;
+    height: 25vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-res{
+    width: 100%;
+    height: 20vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-res img{
+    width: 100%;
+    height: 20vh;
+}
+.kanan-resume{
+    width: 45%;
+    height: 55vh;
+    border: 2px solid red;
+}
+.first-resume{
+    width: 100%;
+    height: 25vh;
+    border: 2px solid blue;
+}
+.judul-resume{
+    width: 100%;
+    height: 5vh;
+    border: 2px solid black;
+    font-size: 15px;
+}
+.isires{
+    width: 100%;
+    height: 18vh;
+    border: 2px solid black;
+}
+.kanan-res{
+      width: 10%;
+      
+}
+.kiri-resume{
+    width: 45%;
+    height: 55vh;
+    border: 2px solid red;
+}
+
+/* SLIDE EMPAT */
+.slide-empat{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(224, 223, 228);
+}
+.bks-empat{
+    width: 85%;
+    height: 95vh;
+}
+.judul-empat{
+    width: 100%;
+    height: 6vh;
+}
+.spcee{
+    height: 1.5vh;
+}
+.deks-empat{
+    width: 100%;
+    height: 6vh;
+    font-size: 14px;
+}
+.space-empat{
+    height: 4vh;
+}
+.porto{
+    width: 100%;
+    flex-wrap: wrap;
+    height: 6vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+}
+.spe{
+    width: 3%;
+}
+.spcxe{
+    height: 1.5vh;
+}
+.tahap1{
+    width: 100%;
+    height: 13vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* SLIDE KELIMA */
+
+.slide-lima{
+    width: 100%;
+    height: 110vh;
+    background-color: chocolate;
+}
+.atas-lima{
+    width: 100%;
+    height: 50vh;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bawah-lima{
+    width: 100%;
+    height: 60vh;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.spcszx{
+    height: 1vh;
+}
+.bks-lima{
+    width: 85%;
+    height: 45vh;
+}
+.bawah-lima{
+    width: 100%;
+    height: 60vh;
+    background-color: rgb(224, 223, 228);
+}
+.judul-lima{
+    width: 100%;
+    height: 6vh;
+    font-size: 18px;
+}
+.carrd1{
+    width: 15%;
+    height: 13vh;
+    gap: 3%;
+    display: flex;
+    border-radius: 15px;
+    justify-content: center;
+    align-items: center;
+    background-color: gray;
+}
+.spacebutton{
+    height: 1vh;
+}
+.bks-carrd{
+    width: 95%;
+    height: 20vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-carrd1{
+    width: 95%;
+    height: 20vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-carrd img,
+.bks-carrd1 img {
+    width: 90%;
+    height: 60%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.all-services{
+    width: 100%;
+    height: 35vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.kiri-service{
+    width: 33.3%;
+    height: 35vh;
+}
+.kanan-service{
+    width: 33.3%;
+    height: 35vh;
+}
+.tengah-service{
+    width: 33.3%;
+    height: 35vh;
+}
+.service-all{
+    width: 100%;
+    height: 15vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logonya{
+    width: 30%;
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.dalem{
+    width: 75%;
+    height: 3vh;
+    background-color: rgb(14, 92, 165);
+    border-radius: 50%;
+    margin-bottom: 50px;
+}
+.judul-service{
+    width: 70%;
+    height: 15vh;
+    margin-top: 10px;
+}
+.atas-service{
+    width: 100%;
+    height: 4vh;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    font-size: 9px;
+}
+.bawah-service{
+    width: 100%;
+    height: 10vh;
+    font-size: 7px;
+}
+.review{
+    width: 100%;
+    height: 30vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+      overflow-x: auto;
+  overflow-y: hidden;
+  width: 100%;
+}
+.review::-webkit-scrollbar{
+    display: none;
+}
+.bks-review{
+    flex-shrink: 0;
+    width: 190%;
+    height: 30vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-review::-webkit-scrollbar{
+    display: none;
+}
+.wong{
+    width: 80%;
+    height: 40vh;
+}
+.reviewny{
+    width: 100%;
+    height: 18vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.space-rev{
+    width: 15%;
+}
+.bks-reviewny{
+    width: 100%;
+    height: 25vh;
+    background-color: white;
+    box-shadow: 0px 2px 2px 0px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.text-review{
+    width: 90%;
+    height: 10vh;
+    font-size: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.wongny{
+    width: 100%;
+    height: 8vh;
+        position: fixed;
+    width: 100%;
+    height: 60px;
+    bottom: 0;
+    left: 0;
+    z-index: 999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.profwong{
+    width: 25%;
+    height: 8vh;
+        position: fixed;
+    width: 100%;
+    height: 60px;
+    bottom: 0;
+    left: 0;
+    z-index: 999;
+    background-color: gray;
+    border-radius: 50%;
+}
+.namany{
+    width: 100%;
+        position: fixed;
+    width: 100%;
+    height: 60px;
+    bottom: 0;
+    left: 0;
+    z-index: 999;
+    height: 3vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.profny{
+    width: 100%;
+        position: fixed;
+    width: 100%;
+    height: 60px;
+    bottom: 0;
+    left: 0;
+    z-index: 999;
+    height: 3vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.s{
+    height: 1vh;
+}
+
+/* SLIDE ENAM */
+
+.slide-enam{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: white;
+}
+.bks-enam{
+    width: 90%;
+    height: 100vh;
+     flex-wrap: wrap;
+}
+.bks-enam-atas{
+    width: 90%;
+    height: 15vh;
+     flex-wrap: wrap;
+}
+.spxc{
+    height: 4vh;
+}
+.formulir{
+    width: 100%;
+    height: 100vh;
+    flex-direction: column;
+     flex-wrap: wrap;
+    border-radius: 30px;
+    background-color: rgb(239, 239, 239);
+}
+.bks-formulir{
+    width: 95%;
+    height: 63vh;
+    flex-direction: column;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.kiri-formulir{
+    width: 100%;
+    height: 60vh;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -140px;
+    background-color: white;
+    box-shadow: 0px 1px 5px 0px;
+}
+.spcxe{
+    height: 5vh;
+}
+.isi-formulir{
+    width: 90%;
+    flex-direction: column;
+    height: 40vh;
+    margin-top: 30px;
+}
+.isi-formulir img{
+    width: 100%;
+    height: 53vh;
+    margin-top: -30px;
+}
+.kanan-formulir{
+    width: 100%;
+    flex-direction: column;
+    height: 45vh;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+    box-shadow: 0px 1px 5px 0px;
+    background-color: white;
+}
+.bks-formulir-kanan{
+    width: 90%;
+    height: 30vh;
+}
+.atas-name{
+    width: 100%;
+    height: 3vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.tengah-name{
+    width: 100%;
+    height: 3vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.tengah-named{
+    width: 100%;
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.kiri-name{
+    width: 47%;
+    height: 5vh;
+}
+.kiri-named{
+    width: 100%;
+    height: 3vh;
+}
+.kiri-namedd{
+    width: 100%;
+    height: 15vh;
+}
+.atas-name-kiri{
+    width: 100%;
+    height: 3vh;
+    
+}
+.atas-name-kirid{
+    width: 100%;
+    height: 3vh;
+    
+}
+.atas-name-kirid input{
+    width: 100%;
+    height: 3vh;
+}
+.atas-name-kiri input{
+    width: 100%;
+    height: 3vh;
+}
+.atas-name-kiridd{
+    width: 100%;
+    height: 17vh;
+    
+}
+.atas-name-kiridd input{
+    width: 100%;
+    height: 17vh;
+}
+.tengah-named button{
+    width: 35%;
+    height: 3vh;
+    margin-top: -10px;
+    border-radius: 35px;
+    color: white;
+    border: none;
+    background-color: rgb(22, 123, 218);
+}
+.copyright{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-copyright{
+    width: 40%;
+    height: 9vh;
+}
+.spcxe{
+    height: 2vh;
+}
+.atas-copyright{
+    width: 100%;
+    height: 2vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.atas-copyright p{
+    font-size: 13px;
+}
+.bawah-copyright{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 11px;
+}
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+  .kiri {
+    position: fixed;
+    width: 100%;
+    height: 60px;
+    bottom: 0;
+    left: 0;
+    z-index: 999;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav {
+    height: auto;
+  }
+
+  .profile,
+  .logo {
+    display: none;
+  }
+  .buttons {
+    display: flex;
+        display: flex;
+    justify-content: space-around;
+    height: 100%;
+  }
+
+  .list-button {
+    font-size: 12px;
+  }
+
+  .kanan {
+    width: 100%;
+    display: flex;
+    margin-bottom: 60px;
+  }
+
+  .text-atas {
+    font-size: 22px;
+  }
+
+  .text-bawah {
+    font-size: 16px;
+  }
+
+  .card-rating {
+    width: 100%;
+  }
+
+  .carrd1 {
+    width: 100%;
+  }
+
+  input, textarea {
+    font-size: 14px;
+  }
+
+  html {
+  scroll-behavior: smooth;
+}
+}
